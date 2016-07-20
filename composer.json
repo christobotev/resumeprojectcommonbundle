@@ -1,0 +1,12 @@
+{
+    "name": "docs/commonbundle",
+    "description": "common functionality between docs-app and docs-api",
+    "type": "library",
+    "authors": [
+        {
+            "name": "H.Botev",
+            "email": "h.botev@viscomp.bg"
+        }
+    ],
+    "require": {}
+}
