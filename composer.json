@@ -1,5 +1,5 @@
 {
-    "name": "docs/commonbundle",
+    "name": "docs/common-bundle",
     "description": "common functionality between docs-app and docs-api",
     "type": "library",
     "authors": [
@@ -8,5 +8,12 @@
             "email": "h.botev@viscomp.bg"
         }
     ],
-    "require": {}
+    "autoload": {
+        "psr-4": {
+            "Docs\\CommonBundle\\": "."
+        }
+    },
+    "require" : {
+        "php" : ">=5.4"
+    }
 }
