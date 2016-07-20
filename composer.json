@@ -2,6 +2,7 @@
     "name": "docs/common-bundle",
     "description": "common functionality between docs-app and docs-api",
     "type": "library",
+    "minimum-stability": "dev",
     "authors": [
         {
             "name": "H.Botev",
