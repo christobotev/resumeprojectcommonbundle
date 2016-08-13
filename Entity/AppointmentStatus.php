@@ -15,21 +15,6 @@ use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 class AppointmentStatus extends AbstractEntity
 {
     /**
-     * @var integer
-     */
-    const STATUS_PENDING = 1;
-
-    /**
-     * @var integer
-     */
-    const STATUS_OPEN = 2;
-
-    /**
-     * @var integer
-     */
-    const STATUS_CLOSED = 3;
-
-    /**
      * @ORM\Column(name="statusID", type="integer")
      * @ORM\Id
      * @ORM\GeneratedValue(strategy="IDENTITY")

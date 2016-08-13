@@ -112,7 +112,7 @@ class Appointment extends AbstractEntity
      * @ORM\ManyToMany (targetEntity="\Docs\CommonBundle\Entity\Symptom")
      * @ORM\JoinTable (name="AppointmentSymptoms",
      *      joinColumns={@ORM\JoinColumn(name="appointmentID", referencedColumnName="appointmentID")},
-     *      inverseJoinColumns={@ORM\JoinColumn(name="SymptomID", referencedColumnName="SymptomID")}
+     *      inverseJoinColumns={@ORM\JoinColumn(name="symptomID", referencedColumnName="symptomID")}
      * )
      */
     protected $symptoms;
