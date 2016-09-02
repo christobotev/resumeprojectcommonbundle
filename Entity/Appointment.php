@@ -40,15 +40,15 @@ class Appointment extends AbstractEntity
     const STATUS_PENDING_STRING = 'Pending';
 
     /**
-     * Appointment canceled status
+     * Appointment closed status
      * @var int
      */
-    const STATUS_CANCELED = 3;
+    const STATUS_CLOSED = 3;
 
     /**
      * @var string
      */
-    const STATUS_CANCELED_STRING = 'Canceled';
+    const STATUS_CLOSED_STRING = 'Closed';
 
     /**
      * @ORM\Column(name="appointmentID", type="integer")
